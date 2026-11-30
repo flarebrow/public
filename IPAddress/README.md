@@ -92,12 +92,12 @@
 | [GU](./country/GU.txt) | Guam | 27 | 218,624 |
 | [GW](./country/GW.txt) | Guinea-Bissau | 4 | 6,656 |
 | [GY](./country/GY.txt) | Guyana | 13 | 68,864 |
-| [HK](./country/HK.txt) | Hong Kong | 3,075 | 16,184,128 |
+| [HK](./country/HK.txt) | Hong Kong | 3,076 | 16,184,640 |
 | [HN](./country/HN.txt) | Honduras | 188 | 537,088 |
 | [HR](./country/HR.txt) | Croatia | 271 | 2,356,224 |
 | [HT](./country/HT.txt) | Haiti | 21 | 154,880 |
 | [HU](./country/HU.txt) | Hungary | 656 | 5,922,048 |
-| [ID](./country/ID.txt) | Indonesia | 4,860 | 17,839,360 |
+| [ID](./country/ID.txt) | Indonesia | 4,864 | 17,841,152 |
 | [IE](./country/IE.txt) | Ireland | 718 | 10,013,248 |
 | [IL](./country/IL.txt) | Israel | 785 | 8,068,992 |
 | [IM](./country/IM.txt) | Isle of Man | 74 | 134,656 |
@@ -110,10 +110,10 @@
 | [JE](./country/JE.txt) | Jersey | 47 | 156,416 |
 | [JM](./country/JM.txt) | Jamaica | 54 | 225,536 |
 | [JO](./country/JO.txt) | Jordan | 128 | 648,192 |
-| [JP](./country/JP.txt) | Japan | 3,212 | 188,726,592 |
+| [JP](./country/JP.txt) | Japan | 3,211 | 188,722,496 |
 | [KE](./country/KE.txt) | Kenya | 383 | 6,267,392 |
 | [KG](./country/KG.txt) | Kyrgyzstan | 119 | 293,888 |
-| [KH](./country/KH.txt) | Cambodia | 271 | 440,320 |
+| [KH](./country/KH.txt) | Cambodia | 270 | 439,808 |
 | [KI](./country/KI.txt) | Kiribati | 6 | 4,352 |
 | [KM](./country/KM.txt) | Comoros | 6 | 8,448 |
 | [KN](./country/KN.txt) | Saint Kitts and Nevis | 23 | 24,064 |
