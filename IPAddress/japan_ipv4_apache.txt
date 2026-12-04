@@ -105,7 +105,6 @@ allow from 27.122.64.0/19
 allow from 27.122.96.0/20
 allow from 27.123.8.0/21
 allow from 27.123.208.0/22
-allow from 27.123.236.0/22
 allow from 27.125.204.0/22
 allow from 27.126.64.0/18
 allow from 27.126.128.0/20
