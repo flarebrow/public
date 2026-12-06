@@ -20,7 +20,7 @@
 | [AZ](./country/AZ.txt) | Azerbaijan | 187 | 773,376 |
 | [BA](./country/BA.txt) | Bosnia and Herzegovina | 160 | 795,136 |
 | [BB](./country/BB.txt) | Barbados | 30 | 168,704 |
-| [BD](./country/BD.txt) | Bangladesh | 2,184 | 2,100,032 |
+| [BD](./country/BD.txt) | Bangladesh | 2,185 | 2,100,544 |
 | [BE](./country/BE.txt) | Belgium | 928 | 12,305,536 |
 | [BF](./country/BF.txt) | Burkina Faso | 51 | 339,200 |
 | [BG](./country/BG.txt) | Bulgaria | 1,351 | 4,350,784 |
