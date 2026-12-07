@@ -97,7 +97,7 @@
 | [HR](./country/HR.txt) | Croatia | 271 | 2,356,224 |
 | [HT](./country/HT.txt) | Haiti | 21 | 154,880 |
 | [HU](./country/HU.txt) | Hungary | 656 | 5,922,048 |
-| [ID](./country/ID.txt) | Indonesia | 4,871 | 17,843,968 |
+| [ID](./country/ID.txt) | Indonesia | 4,873 | 17,844,480 |
 | [IE](./country/IE.txt) | Ireland | 719 | 9,997,376 |
 | [IL](./country/IL.txt) | Israel | 783 | 8,067,712 |
 | [IM](./country/IM.txt) | Isle of Man | 74 | 134,656 |
@@ -142,7 +142,7 @@
 | [MH](./country/MH.txt) | Marshall Islands | 8 | 30,976 |
 | [MK](./country/MK.txt) | North Macedonia | 109 | 685,568 |
 | [ML](./country/ML.txt) | Mali | 28 | 92,928 |
-| [MM](./country/MM.txt) | Myanmar | 235 | 247,296 |
+| [MM](./country/MM.txt) | Myanmar | 236 | 247,808 |
 | [MN](./country/MN.txt) | Mongolia | 135 | 180,992 |
 | [MO](./country/MO.txt) | Macao | 31 | 339,712 |
 | [MP](./country/MP.txt) | Northern Mariana Islands | 7 | 16,128 |
@@ -164,7 +164,7 @@
 | [NI](./country/NI.txt) | Nicaragua | 49 | 411,136 |
 | [NL](./country/NL.txt) | Netherlands | 5,731 | 47,987,232 |
 | [NO](./country/NO.txt) | Norway | 1,266 | 15,534,864 |
-| [NP](./country/NP.txt) | Nepal | 273 | 586,240 |
+| [NP](./country/NP.txt) | Nepal | 272 | 585,728 |
 | [NR](./country/NR.txt) | Nauru | 7 | 10,240 |
 | [NU](./country/NU.txt) | Niue | 2 | 2,048 |
 | [NZ](./country/NZ.txt) | New Zealand | 1,273 | 6,530,816 |
@@ -220,7 +220,7 @@
 | [TR](./country/TR.txt) | Turkey | 1,635 | 16,830,720 |
 | [TT](./country/TT.txt) | Trinidad and Tobago | 53 | 543,744 |
 | [TV](./country/TV.txt) | Tuvalu | 1 | 8,192 |
-| [TW](./country/TW.txt) | Taiwan, Province of China | 737 | 35,743,488 |
+| [TW](./country/TW.txt) | Taiwan, Province of China | 739 | 35,744,000 |
 | [TZ](./country/TZ.txt) | Tanzania, United Republic of | 198 | 1,091,072 |
 | [UA](./country/UA.txt) | Ukraine | 2,668 | 9,082,496 |
 | [UG](./country/UG.txt) | Uganda | 110 | 1,426,432 |
