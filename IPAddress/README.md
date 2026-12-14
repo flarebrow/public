@@ -14,13 +14,13 @@
 | [AR](./country/AR.txt) | Argentina | 1,605 | 19,433,216 |
 | [AS](./country/AS.txt) | American Samoa | 2 | 5,120 |
 | [AT](./country/AT.txt) | Austria | 1,918 | 11,188,320 |
-| [AU](./country/AU.txt) | Australia | 5,677 | 46,015,232 |
+| [AU](./country/AU.txt) | Australia | 5,678 | 46,015,488 |
 | [AW](./country/AW.txt) | Aruba | 12 | 111,872 |
 | [AX](./country/AX.txt) | Åland Islands | 3 | 4,864 |
 | [AZ](./country/AZ.txt) | Azerbaijan | 187 | 773,376 |
 | [BA](./country/BA.txt) | Bosnia and Herzegovina | 160 | 795,136 |
 | [BB](./country/BB.txt) | Barbados | 30 | 168,704 |
-| [BD](./country/BD.txt) | Bangladesh | 2,186 | 2,101,056 |
+| [BD](./country/BD.txt) | Bangladesh | 2,187 | 2,101,312 |
 | [BE](./country/BE.txt) | Belgium | 929 | 12,306,048 |
 | [BF](./country/BF.txt) | Burkina Faso | 51 | 339,200 |
 | [BG](./country/BG.txt) | Bulgaria | 1,351 | 4,350,784 |
@@ -47,7 +47,7 @@
 | [CK](./country/CK.txt) | Cook Islands | 2 | 8,704 |
 | [CL](./country/CL.txt) | Chile | 635 | 9,635,840 |
 | [CM](./country/CM.txt) | Cameroon | 58 | 600,064 |
-| [CN](./country/CN.txt) | China | 5,517 | 342,985,472 |
+| [CN](./country/CN.txt) | China | 5,516 | 342,984,960 |
 | [CO](./country/CO.txt) | Colombia | 525 | 17,524,224 |
 | [CR](./country/CR.txt) | Costa Rica | 173 | 2,335,488 |
 | [CU](./country/CU.txt) | Cuba | 17 | 257,024 |
@@ -97,11 +97,11 @@
 | [HR](./country/HR.txt) | Croatia | 271 | 2,356,224 |
 | [HT](./country/HT.txt) | Haiti | 21 | 154,880 |
 | [HU](./country/HU.txt) | Hungary | 656 | 5,922,048 |
-| [ID](./country/ID.txt) | Indonesia | 4,881 | 17,849,856 |
+| [ID](./country/ID.txt) | Indonesia | 4,884 | 17,851,648 |
 | [IE](./country/IE.txt) | Ireland | 721 | 9,997,120 |
 | [IL](./country/IL.txt) | Israel | 782 | 8,067,648 |
 | [IM](./country/IM.txt) | Isle of Man | 75 | 134,912 |
-| [IN](./country/IN.txt) | India | 7,254 | 42,050,048 |
+| [IN](./country/IN.txt) | India | 7,255 | 42,050,304 |
 | [IO](./country/IO.txt) | British Indian Ocean Territory | 2 | 3,072 |
 | [IQ](./country/IQ.txt) | Iraq | 288 | 453,184 |
 | [IR](./country/IR.txt) | Iran, Islamic Republic of | 1,750 | 10,841,088 |
@@ -224,7 +224,7 @@
 | [TZ](./country/TZ.txt) | Tanzania, United Republic of | 198 | 1,091,072 |
 | [UA](./country/UA.txt) | Ukraine | 2,669 | 9,082,752 |
 | [UG](./country/UG.txt) | Uganda | 110 | 1,426,432 |
-| [US](./country/US.txt) | United States | 29,862 | 1,606,197,920 |
+| [US](./country/US.txt) | United States | 30,256 | 1,607,166,880 |
 | [UY](./country/UY.txt) | Uruguay | 59 | 2,516,992 |
 | [UZ](./country/UZ.txt) | Uzbekistan | 184 | 338,176 |
 | [VA](./country/VA.txt) | Holy See (Vatican City State) | 4 | 10,752 |
