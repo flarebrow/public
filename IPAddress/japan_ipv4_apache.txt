@@ -2231,7 +2231,6 @@ allow from 149.54.128.0/17
 allow from 149.234.188.0/24
 allow from 149.234.190.0/24
 allow from 150.1.0.0/16
-allow from 150.2.0.0/16
 allow from 150.3.0.0/16
 allow from 150.4.0.0/16
 allow from 150.5.64.0/18
