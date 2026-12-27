@@ -174,7 +174,7 @@
 | [PF](./country/PF.txt) | French Polynesia | 19 | 75,520 |
 | [PG](./country/PG.txt) | Papua New Guinea | 65 | 67,840 |
 | [PH](./country/PH.txt) | Philippines | 850 | 6,277,440 |
-| [PK](./country/PK.txt) | Pakistan | 784 | 5,623,296 |
+| [PK](./country/PK.txt) | Pakistan | 785 | 5,623,808 |
 | [PL](./country/PL.txt) | Poland | 3,967 | 20,086,344 |
 | [PM](./country/PM.txt) | Saint Pierre and Miquelon | 2 | 4,608 |
 | [PR](./country/PR.txt) | Puerto Rico | 288 | 878,848 |
