@@ -20,7 +20,7 @@
 | [AZ](./country/AZ.txt) | Azerbaijan | 188 | 773,888 |
 | [BA](./country/BA.txt) | Bosnia and Herzegovina | 160 | 795,136 |
 | [BB](./country/BB.txt) | Barbados | 30 | 168,704 |
-| [BD](./country/BD.txt) | Bangladesh | 2,190 | 2,102,592 |
+| [BD](./country/BD.txt) | Bangladesh | 2,191 | 2,103,104 |
 | [BE](./country/BE.txt) | Belgium | 933 | 12,307,072 |
 | [BF](./country/BF.txt) | Burkina Faso | 51 | 339,200 |
 | [BG](./country/BG.txt) | Bulgaria | 1,350 | 4,350,016 |
@@ -97,7 +97,7 @@
 | [HR](./country/HR.txt) | Croatia | 271 | 2,356,224 |
 | [HT](./country/HT.txt) | Haiti | 21 | 154,880 |
 | [HU](./country/HU.txt) | Hungary | 657 | 5,922,560 |
-| [ID](./country/ID.txt) | Indonesia | 4,893 | 17,854,464 |
+| [ID](./country/ID.txt) | Indonesia | 4,895 | 17,855,232 |
 | [IE](./country/IE.txt) | Ireland | 724 | 9,996,352 |
 | [IL](./country/IL.txt) | Israel | 782 | 8,067,648 |
 | [IM](./country/IM.txt) | Isle of Man | 75 | 134,912 |
@@ -110,7 +110,7 @@
 | [JE](./country/JE.txt) | Jersey | 48 | 156,672 |
 | [JM](./country/JM.txt) | Jamaica | 54 | 225,536 |
 | [JO](./country/JO.txt) | Jordan | 128 | 648,192 |
-| [JP](./country/JP.txt) | Japan | 3,207 | 188,645,440 |
+| [JP](./country/JP.txt) | Japan | 3,204 | 188,643,136 |
 | [KE](./country/KE.txt) | Kenya | 386 | 6,271,488 |
 | [KG](./country/KG.txt) | Kyrgyzstan | 118 | 292,608 |
 | [KH](./country/KH.txt) | Cambodia | 271 | 439,296 |
@@ -224,7 +224,7 @@
 | [TZ](./country/TZ.txt) | Tanzania, United Republic of | 198 | 1,091,072 |
 | [UA](./country/UA.txt) | Ukraine | 2,667 | 9,085,056 |
 | [UG](./country/UG.txt) | Uganda | 111 | 1,427,456 |
-| [US](./country/US.txt) | United States | 30,301 | 1,607,106,208 |
+| [US](./country/US.txt) | United States | 30,301 | 1,607,108,512 |
 | [UY](./country/UY.txt) | Uruguay | 59 | 2,516,992 |
 | [UZ](./country/UZ.txt) | Uzbekistan | 184 | 338,176 |
 | [VA](./country/VA.txt) | Holy See (Vatican City State) | 4 | 10,752 |
