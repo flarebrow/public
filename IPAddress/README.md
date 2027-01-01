@@ -47,25 +47,25 @@
 | [CK](./country/CK.txt) | Cook Islands | 2 | 8,704 |
 | [CL](./country/CL.txt) | Chile | 635 | 9,570,560 |
 | [CM](./country/CM.txt) | Cameroon | 59 | 600,576 |
-| [CN](./country/CN.txt) | China | 5,516 | 342,984,960 |
+| [CN](./country/CN.txt) | China | 5,515 | 342,984,704 |
 | [CO](./country/CO.txt) | Colombia | 525 | 17,507,840 |
 | [CR](./country/CR.txt) | Costa Rica | 173 | 2,335,488 |
 | [CU](./country/CU.txt) | Cuba | 17 | 257,024 |
 | [CV](./country/CV.txt) | Cabo Verde | 23 | 38,144 |
 | [CW](./country/CW.txt) | Curaçao | 44 | 189,440 |
-| [CY](./country/CY.txt) | Cyprus | 517 | 1,325,632 |
+| [CY](./country/CY.txt) | Cyprus | 516 | 1,325,376 |
 | [CZ](./country/CZ.txt) | Czechia | 1,589 | 9,563,328 |
-| [DE](./country/DE.txt) | Germany | 8,767 | 126,711,360 |
+| [DE](./country/DE.txt) | Germany | 8,771 | 126,645,312 |
 | [DJ](./country/DJ.txt) | Djibouti | 8 | 47,360 |
 | [DK](./country/DK.txt) | Denmark | 1,296 | 12,007,712 |
 | [DM](./country/DM.txt) | Dominica | 13 | 10,496 |
 | [DO](./country/DO.txt) | Dominican Republic | 148 | 1,623,296 |
 | [DZ](./country/DZ.txt) | Algeria | 36 | 4,767,232 |
 | [EC](./country/EC.txt) | Ecuador | 317 | 2,728,448 |
-| [EE](./country/EE.txt) | Estonia | 479 | 1,367,080 |
+| [EE](./country/EE.txt) | Estonia | 480 | 1,367,336 |
 | [EG](./country/EG.txt) | Egypt | 180 | 24,152,320 |
 | [ER](./country/ER.txt) | Eritrea | 1 | 4,096 |
-| [ES](./country/ES.txt) | Spain | 3,441 | 31,893,376 |
+| [ES](./country/ES.txt) | Spain | 3,440 | 31,893,120 |
 | [ET](./country/ET.txt) | Ethiopia | 18 | 371,200 |
 | [EU](./country/EU.txt) | unknown | 8 | 201,984 |
 | [FI](./country/FI.txt) | Finland | 989 | 13,932,352 |
@@ -75,7 +75,7 @@
 | [FO](./country/FO.txt) | Faroe Islands | 14 | 45,056 |
 | [FR](./country/FR.txt) | France | 4,194 | 81,594,192 |
 | [GA](./country/GA.txt) | Gabon | 25 | 393,728 |
-| [GB](./country/GB.txt) | United Kingdom | 8,286 | 138,971,136 |
+| [GB](./country/GB.txt) | United Kingdom | 8,284 | 138,969,600 |
 | [GD](./country/GD.txt) | Grenada | 15 | 11,264 |
 | [GE](./country/GE.txt) | Georgia | 315 | 1,306,944 |
 | [GF](./country/GF.txt) | French Guiana | 6 | 22,528 |
@@ -92,7 +92,7 @@
 | [GU](./country/GU.txt) | Guam | 27 | 218,624 |
 | [GW](./country/GW.txt) | Guinea-Bissau | 6 | 7,168 |
 | [GY](./country/GY.txt) | Guyana | 13 | 68,864 |
-| [HK](./country/HK.txt) | Hong Kong | 3,082 | 16,199,488 |
+| [HK](./country/HK.txt) | Hong Kong | 3,082 | 16,198,976 |
 | [HN](./country/HN.txt) | Honduras | 188 | 537,088 |
 | [HR](./country/HR.txt) | Croatia | 271 | 2,356,224 |
 | [HT](./country/HT.txt) | Haiti | 21 | 154,880 |
@@ -101,7 +101,7 @@
 | [IE](./country/IE.txt) | Ireland | 723 | 9,990,208 |
 | [IL](./country/IL.txt) | Israel | 784 | 8,068,928 |
 | [IM](./country/IM.txt) | Isle of Man | 75 | 134,912 |
-| [IN](./country/IN.txt) | India | 7,265 | 42,053,888 |
+| [IN](./country/IN.txt) | India | 7,266 | 42,054,400 |
 | [IO](./country/IO.txt) | British Indian Ocean Territory | 2 | 3,072 |
 | [IQ](./country/IQ.txt) | Iraq | 289 | 454,208 |
 | [IR](./country/IR.txt) | Iran, Islamic Republic of | 1,751 | 10,840,576 |
@@ -130,7 +130,7 @@
 | [LR](./country/LR.txt) | Liberia | 20 | 40,192 |
 | [LS](./country/LS.txt) | Lesotho | 20 | 121,344 |
 | [LT](./country/LT.txt) | Lithuania | 974 | 4,163,328 |
-| [LU](./country/LU.txt) | Luxembourg | 540 | 1,848,320 |
+| [LU](./country/LU.txt) | Luxembourg | 541 | 1,848,576 |
 | [LV](./country/LV.txt) | Latvia | 435 | 1,848,320 |
 | [LY](./country/LY.txt) | Libya | 75 | 464,128 |
 | [MA](./country/MA.txt) | Morocco | 78 | 12,274,176 |
@@ -162,7 +162,7 @@
 | [NF](./country/NF.txt) | Norfolk Island | 2 | 768 |
 | [NG](./country/NG.txt) | Nigeria | 404 | 3,218,432 |
 | [NI](./country/NI.txt) | Nicaragua | 49 | 411,136 |
-| [NL](./country/NL.txt) | Netherlands | 5,794 | 48,047,648 |
+| [NL](./country/NL.txt) | Netherlands | 5,795 | 48,047,904 |
 | [NO](./country/NO.txt) | Norway | 1,271 | 15,510,288 |
 | [NP](./country/NP.txt) | Nepal | 277 | 588,288 |
 | [NR](./country/NR.txt) | Nauru | 7 | 10,240 |
@@ -173,7 +173,7 @@
 | [PE](./country/PE.txt) | Peru | 233 | 3,248,640 |
 | [PF](./country/PF.txt) | French Polynesia | 19 | 75,520 |
 | [PG](./country/PG.txt) | Papua New Guinea | 64 | 67,328 |
-| [PH](./country/PH.txt) | Philippines | 848 | 6,276,928 |
+| [PH](./country/PH.txt) | Philippines | 849 | 6,277,440 |
 | [PK](./country/PK.txt) | Pakistan | 784 | 5,622,784 |
 | [PL](./country/PL.txt) | Poland | 3,967 | 20,086,344 |
 | [PM](./country/PM.txt) | Saint Pierre and Miquelon | 2 | 4,608 |
@@ -186,11 +186,11 @@
 | [RE](./country/RE.txt) | Réunion | 24 | 409,856 |
 | [RO](./country/RO.txt) | Romania | 2,464 | 7,882,112 |
 | [RS](./country/RS.txt) | Serbia | 387 | 2,314,752 |
-| [RU](./country/RU.txt) | Russian Federation | 8,709 | 45,348,928 |
+| [RU](./country/RU.txt) | Russian Federation | 8,708 | 45,349,696 |
 | [RW](./country/RW.txt) | Rwanda | 32 | 282,368 |
 | [SA](./country/SA.txt) | Saudi Arabia | 592 | 11,237,696 |
 | [SB](./country/SB.txt) | Solomon Islands | 12 | 14,336 |
-| [SC](./country/SC.txt) | Seychelles | 813 | 9,067,776 |
+| [SC](./country/SC.txt) | Seychelles | 814 | 9,068,032 |
 | [SD](./country/SD.txt) | Sudan | 34 | 1,891,072 |
 | [SE](./country/SE.txt) | Sweden | 2,063 | 31,430,944 |
 | [SG](./country/SG.txt) | Singapore | 1,766 | 29,226,560 |
@@ -222,9 +222,9 @@
 | [TV](./country/TV.txt) | Tuvalu | 1 | 8,192 |
 | [TW](./country/TW.txt) | Taiwan, Province of China | 739 | 35,744,000 |
 | [TZ](./country/TZ.txt) | Tanzania, United Republic of | 199 | 1,092,096 |
-| [UA](./country/UA.txt) | Ukraine | 2,667 | 9,085,056 |
+| [UA](./country/UA.txt) | Ukraine | 2,666 | 9,084,544 |
 | [UG](./country/UG.txt) | Uganda | 111 | 1,427,456 |
-| [US](./country/US.txt) | United States | 30,327 | 1,607,075,232 |
+| [US](./country/US.txt) | United States | 30,329 | 1,607,076,512 |
 | [UY](./country/UY.txt) | Uruguay | 59 | 2,516,992 |
 | [UZ](./country/UZ.txt) | Uzbekistan | 184 | 338,176 |
 | [VA](./country/VA.txt) | Holy See (Vatican City State) | 4 | 10,752 |
